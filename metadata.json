@@ -1,0 +1,6 @@
+{
+  "name": "Hangman Game",
+  "description": "A simple text-based Hangman game where the player guesses a word one letter at a time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
